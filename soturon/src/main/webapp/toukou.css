@@ -1,0 +1,104 @@
+
+    /* 共通スタイル */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff8f0;
+      color: #333;
+      padding-top: 40px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2rem;
+      color: #f67280;
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    h1::after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      background-color: #f8b195;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    form {
+      width: 90%;
+      max-width: 600px;
+      margin: 0 auto 30px;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    input[type="text"],
+    select {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      box-sizing: border-box;
+    }
+
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+
+    label {
+      font-weight: 500;
+    }
+
+    .input-group {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+
+    .input-group input[type="text"] {
+      flex: 1;
+    }
+
+    .input-group button {
+      background-color: #e57373;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      padding: 6px 10px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .input-group button:hover {
+      background-color: #d32f2f;
+    }
+
+    #add-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, #f67280, #f8b195);
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 10px;
+    }
+
+    #add-btn:hover {
+      background: linear-gradient(135deg, #f06292, #fbc2eb);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+    }
+
+    input[type="submit"] {
+      backg
